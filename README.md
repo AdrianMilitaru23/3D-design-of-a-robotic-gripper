@@ -6,7 +6,7 @@ This repository contains the original SolidWorks CAD files, STEP exports, and vi
 
 ## Project Preview
 
-![Robotic Gripper](Images/2.webp)
+![Robotic Gripper](Images/2.png)
 
 ### Assembly Animation
 
@@ -67,31 +67,31 @@ STEP files can be imported into compatible CAD software such as Fusion 360, Free
 
 ### Complete Assembly
 
-![Assembly Front View](Images/1.webp)
+![Assembly Front View](Images/1.png)
 
-![Assembly Perspective](Images/2.webp)
+![Assembly Perspective](Images/2.png)
 
 ### Individual Mechanical Components
 
-![Component 1](Images/4.webp)
+![Component 1](Images/4.png)
 
-![Component 2](Images/5.webp)
+![Component 2](Images/5.png)
 
-![Component 3](Images/6.webp)
+![Component 3](Images/6.png)
 
-![Component 4](Images/7(1).webp)
+![Component 4](Images/7(1).png)
 
-![Component 5](Images/8.webp)
+![Component 5](Images/8.png)
 
-![Component 6](Images/9.webp)
+![Component 6](Images/9.png)
 
-![Component 7](Images/10.webp)
+![Component 7](Images/10.png)
 
-![Component 8](Images/11.webp)
+![Component 8](Images/11.png)
 
-![Component 9](Images/12.webp)
+![Component 9](Images/12.png)
 
-![Component 10](Images/13.webp)
+![Component 10](Images/13.png)
 
 ## Software and Tools
 
